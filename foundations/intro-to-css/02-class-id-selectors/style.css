@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.one {
+    background-color: rgba(245, 135, 150, 0.696);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#one {
+    font-size: 36px;
+    color: hsl(223, 100%, 50%)
+}
+
+.two {
+    font-size: 24px;
+}
+
+#two {
+    background-color: #95f181bd;
+    font-weight: bold;
+    font-size: 24px;
+}
